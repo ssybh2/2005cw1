@@ -1,1 +1,1 @@
-I hate coursework and being hated.
+I love my wife
